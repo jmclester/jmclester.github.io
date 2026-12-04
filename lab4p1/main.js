@@ -19,9 +19,9 @@ const events = ["spontaneously combusted", "melted into a puddle on the sidewalk
 
 function returnRandomStoryString() {
 
-  const randomCharacter = characters;
-  const randomPlace = places;
-  const randomEvent = events;
+  const randomCharacter = randomValueFromArray(characters);
+  const randomPlace = randomValueFromArray(places);
+  const randomEvent = randomValueFromArray(events);
 
 
   let storyText = `It was 94 Fahrenheit outside, so ${randomCharacter} went for a walk. When they got to ${randomPlace}, they stared in horror for a few moments, then ${randomEvent}. Bob saw the whole thing, but was not surprised — ${randomCharacter} weighs 300 pounds, and it was a hot day.`;
