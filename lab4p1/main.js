@@ -18,18 +18,21 @@ const events = ["spontaneously combusted", "melted into a puddle on the sidewalk
 // Partial return random string function
 
 function returnRandomStoryString() {
-  const randomCharacter = 
-  const randomPlace =
-  const randomEvent =
+
+  const randomCharacter = characters;
+  const randomPlace = places;
+  const randomEvent = events;
 
 
-  let storyText = "It was 94 Fahrenheit outside, so :insertx: went for a walk. When they got to :inserty:, they stared in horror for a few moments, then :insertz:. Bob saw the whole thing, but was not surprised — :insertx: weighs 300 pounds, and it was a hot day."
-    return storyText;
+  let storyText = `It was 94 Fahrenheit outside, so ${randomCharacter} went for a walk. When they got to ${randomPlace}, they stared in horror for a few moments, then ${randomEvent}. Bob saw the whole thing, but was not surprised — ${randomCharacter} weighs 300 pounds, and it was a hot day.`;
+  return storyText;
+  
 }
 
 // Event listener and partial generate function definition
 
 generateBtn.addEventListener("click", generateStory);
+let newStory = returnRandomStoryString
 
 function generateStory() {
     if (customName.value !== "") {
